@@ -50,6 +50,8 @@ La revisión depende del riesgo del corte: los mecánicos los revisa solo `sol`;
 
 Ningún agente hace commit, push ni PR salvo que lo pidas. Cuando lo pidas, se usa [Conventional Commits](https://www.conventionalcommits.org/) y el trabajo va en una rama propia.
 
+Si el workspace usa un gestor de tickets (Jira, Linear, GitHub Issues), decláralo en `contexto` de `equipo.json`. Cada commit cita la clave en el pie (`Refs: PROJ-12`) y cada PR lleva las claves en el título y abre su descripción con una sección que enlaza cada ticket, para que quien revise vea qué problema atiende. Sin ticket, `plan` pregunta antes del commit.
+
 Los commits, PR y merges **no incluyen a ningún agente de IA como autor o colaborador**: sin `Co-Authored-By: Claude`, sin "Generated with Claude Code" ni firmas de Codex. La autoría es siempre de la persona. Para reforzarlo en Claude Code, desactiva la firma automática en `~/.claude/settings.json`:
 
 ```json

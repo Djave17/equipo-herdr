@@ -9,7 +9,7 @@ Un equipo de siete agentes de IA que trabajan juntos sobre herdr (`hc`). Funcion
 | Negocio | `docs` | Codex GPT-6 Luna · low | Documenta funcionalidades y decisiones en `docs/` y responde preguntas de negocio y código. |
 | Desarrollo | `luna` | Codex GPT-6 Luna · high | Codifica con TDD. |
 | Desarrollo | `haiku` | Claude Haiku 5.5 · high | Codifica cortes acotados o mecánicos. `plan` elige entre `haiku` y `luna` por corte. |
-| Desarrollo | `sol` | Codex GPT-6.1 Sol · medium | Ejecuta las pruebas y verifica la arquitectura. |
+| Desarrollo | `sol` | Codex GPT-6.2 Sol · medium | Ejecuta las pruebas y verifica la arquitectura. |
 | Desarrollo | `revisor` | Claude Opus 5.5 · medium | Verifica los objetivos del plan, la arquitectura y SOLID. Interviene según el riesgo del corte. Si encuentra problemas, devuelve el trabajo al codificador. |
 | Diseño | `diseno` | Claude Opus 5.5 · high | Diseño UI/UX. Accesible por Remote Control. |
 

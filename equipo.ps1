@@ -16,7 +16,7 @@ acentos viven en los .md y .json del kit, que se leen como UTF-8.
 [CmdletBinding()]
 param(
     [Parameter(Mandatory = $true, Position = 0)]
-    [ValidateSet('instalar', 'iniciar', 'plan', 'diseno', 'luna', 'sol', 'revisor', 'docs',
+    [ValidateSet('instalar', 'iniciar', 'plan', 'diseno', 'luna', 'haiku', 'sol', 'revisor', 'docs',
         'generar', 'plantillas', 'estado', 'cerrar', 'acceso-directo', 'verificar')]
     [string]$Accion,
     [Parameter(Position = 1)][string]$Tarea,

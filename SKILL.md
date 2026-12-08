@@ -15,7 +15,7 @@ Kit global, con una única copia en `~/.agents/skills/equipo-herdr/`. Cada works
 | Negocio | `docs`: documenta y responde al usuario sobre negocio y código | Codex `gpt-6-luna` | low | No | Sí |
 | Desarrollo | `luna`: codifica | Codex `gpt-6-luna` | high | No | No |
 | Desarrollo | `haiku`: codifica cortes acotados o mecánicos | Claude `claude-haiku-5-5` | high | No | No |
-| Desarrollo | `sol`: verifica tests y arquitectura | Codex `gpt-6.1-sol` | medium | No | No |
+| Desarrollo | `sol`: verifica tests y arquitectura | Codex `gpt-6.2-sol` | medium | No | No |
 | Desarrollo | `revisor`: objetivos del plan, arquitectura y SOLID | Claude `claude-opus-5-5` | medium | No | No |
 | Diseño | `diseno`: UI/UX | Claude `claude-opus-5-5` | high | Sí | No |
 
