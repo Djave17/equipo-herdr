@@ -56,7 +56,13 @@ Decides tú por cada corte, siempre buscando el menor uso de tokens que cumpla e
 - **`luna`**: lógica de negocio, diseño de puertos/adaptadores, persistencia o concurrencia, bugs sin causa conocida, cortes que cruzan módulos.
 - Ante la duda, `haiku` con instrucciones precisas; si consulta o falla dos veces, pasa el corte a `luna`.
 - Un solo codificador por corte. Usa ambos en paralelo solo si los cortes no comparten archivos y la tarea es grande; un agente extra tiene un costo fijo de arranque.
-- Escribe encargos precisos (archivos, patrón, comando de prueba) para que el codificador no explore.
+- **Encargo con especificación de código.** Antes de lanzar a `luna` o `haiku`, lee tú el código y escribe, por corte, en `plan.md` o en `encargo-<rol>.md`:
+  - **Archivos:** la lista exacta de archivos a crear, modificar o borrar, con la ruta completa.
+  - **Spec de código:** firmas de funciones, componentes y tipos (parámetros, props y retorno), y el archivo existente que sirve de patrón (`ruta:línea`).
+  - **Nombres:** cómo se llaman los archivos, clases, componentes, funciones, claves de i18n y tokens, según la convención del repositorio.
+  - **Prueba:** el comando exacto y la línea base contra la que se compara.
+
+  Así el codificador no explora ni decide el diseño, y gasta menos tokens. Un encargo que solo dice qué lograr, sin el cómo, termina en rondas de corrección por tamaño o por estructura.
 - Anota la elección y su motivo en `decisiones.md`. `sol` y `revisor` verifican igual a ambos.
 
 ## Orquestación (solo tú lanzas agentes)
