@@ -29,7 +29,7 @@
   },
   "roles": {
     "plan": {
-      "grupo": "negocio", "cli": "claude", "modelo": "claude-opus-5-5", "esfuerzo": "high",
+      "grupo": "negocio", "cli": "claude", "modelo": "claude-opus-5-6", "esfuerzo": "high",
       "remoto": true, "persistente": true,
       "descripcion": "Planificador y orquestador",
       "skills": [
@@ -74,7 +74,7 @@
       ]
     },
     "revisor": {
-      "grupo": "desarrollo", "cli": "claude", "modelo": "claude-opus-5-5", "esfuerzo": "medium",
+      "grupo": "desarrollo", "cli": "claude", "modelo": "claude-opus-5-6", "esfuerzo": "medium",
       "remoto": false, "persistente": false,
       "descripcion": "Revisor de objetivos del plan, arquitectura y SOLID",
       "skills": [
@@ -82,7 +82,7 @@
       ]
     },
     "diseno": {
-      "grupo": "diseno", "cli": "claude", "modelo": "claude-opus-5-5", "esfuerzo": "high",
+      "grupo": "diseno", "cli": "claude", "modelo": "claude-opus-5-6", "esfuerzo": "high",
       "remoto": true, "persistente": false,
       "descripcion": "Diseño UI/UX",
       "skills": [
